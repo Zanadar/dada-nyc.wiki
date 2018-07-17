@@ -8,4 +8,4 @@ Get an Account:
 Follow:
 - https://support.portswigger.net/customer/portal/articles/1783075-installing-burp-s-ca-certificate-in-your-browser
 
-ProxyOmega > Options > Import:
+ProxyOmega > Options > Import > [this file](https://raw.githubusercontent.com/Zanadar/dada-nyc/master/OmegaOptions.bak)
