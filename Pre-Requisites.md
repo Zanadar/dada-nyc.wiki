@@ -1,6 +1,7 @@
 Install:
 - https://portswigger.net/burp/communitydownload
 - https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=en
+- Docker
 
 Get an Account:
 - https://signup.heroku.com/
