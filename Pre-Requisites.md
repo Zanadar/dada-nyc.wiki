@@ -1,4 +1,11 @@
 Install:
+- https://portswigger.net/burp/communitydownload
+- https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif?hl=en
+
+Get an Account:
+- https://signup.heroku.com/
 
 Follow:
 - https://support.portswigger.net/customer/portal/articles/1783075-installing-burp-s-ca-certificate-in-your-browser
+
+ProxyOmega > Options > Import:
